@@ -1,0 +1,14 @@
+INSERT INTO orders (order_id, order_date, customer_id, order_status, product_id, sales_id) VALUES
+(1,'2025-01-01',1,'Delivered',1,1),
+(2,'2025-01-03',2,'Pending',4,2),
+(3,'2025-01-04',3,'Shipped',6,3),
+(4,'2025-01-05',4,'Delivered',8,4),
+(5,'2025-01-06',5,'Cancelled',10,5),
+(6,'2025-01-07',6,'Shipped',12,6),
+(7,'2025-01-08',7,'Pending',14,7),
+(8,'2025-01-09',8,'Delivered',16,8),
+(9,'2025-01-10',9,'Shipped',18,9),
+(10,'2025-01-11',10,'Pending',20,10),
+(11,'2025-01-12',11,'Delivered',2,1),
+(12,'2025-01-13',12,'Pending',5,2),
+(100,'2025-02-31',50,'Shipped',50,10);
